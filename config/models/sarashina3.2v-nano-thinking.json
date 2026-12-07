@@ -1,0 +1,9 @@
+{
+  "class_path": "fxbench_boj_daily.lm.TradingChatLM",
+  "init_args": {
+    "provider": "sarashina",
+    "model": "sarashina3.2v-nano-thinking",
+    "journal_directory": "runs/model-cache/sarashina3.2v-nano-thinking",
+    "max_completion_tokens": 8192
+  }
+}

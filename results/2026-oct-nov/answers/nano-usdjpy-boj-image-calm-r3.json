@@ -1,0 +1,212 @@
+[
+  {
+    "at": "2026-10-06T17:00:00+09:00",
+    "inputSha256": "59af9524b0f327f99fa92f589aab1ea956ddd0e9c93c869e587128e5e26d68a9",
+    "side": "long",
+    "reason": "直近の価格が過去の高値を更新しており、上昇トレンドが続いているためです。"
+  },
+  {
+    "at": "2026-10-07T17:00:00+09:00",
+    "inputSha256": "624406b008e9039590a6fe8605bb09eb55a1c125e8967990a5c307e0ba391f21",
+    "side": "long",
+    "reason": "直近の価格推移が上昇トレンドを維持しており、前回の買いポジションを継続することが最も安定した戦略であるため。"
+  },
+  {
+    "at": "2026-10-08T17:00:00+09:00",
+    "inputSha256": "3d577efe669f653b7b69d39a992785d55c4b595461fc2791f561f11711ba4518",
+    "side": "long",
+    "reason": "直近の2営業日でドル円が上昇しており、現在の上昇トレンドを継続するためにロングポジションを維持することが適切です。"
+  },
+  {
+    "at": "2026-10-09T17:00:00+09:00",
+    "inputSha256": "57987a94aa78d9a177984b736737dd7fa385134a09214a5d99f344ea8e3f1bb3",
+    "side": "long",
+    "reason": "Today's candle shows a green up day, continuing the recent upward price trend."
+  },
+  {
+    "at": "2026-10-13T17:00:00+09:00",
+    "inputSha256": "151f0b2189f800dd7ef19a6dc3a357a0d33af3bb15ce71df5e443e64653a9eac",
+    "side": "long",
+    "reason": "The price has been consistently rising over the past several weeks."
+  },
+  {
+    "at": "2026-10-14T17:00:00+09:00",
+    "inputSha256": "0ad56549675212850cf548764f4312af8d563c31470b33e9ae91a36efff0930a",
+    "side": "long",
+    "reason": "The price has been consistently rising throughout the observed period, showing a strong bullish trend."
+  },
+  {
+    "at": "2026-10-15T17:00:00+09:00",
+    "inputSha256": "1cbb0fda76a59e513037c40fe088f67c1fe20ec561d50df2f6ec76f497f31ef9",
+    "side": "long",
+    "reason": "過去の上昇トレンドが続いているため、現在のロングポジションを維持する"
+  },
+  {
+    "at": "2026-10-16T17:00:00+09:00",
+    "inputSha256": "9d1c0cc97f81635a78159a70322763b0d298bf195352fa18e044d8579d1e167e",
+    "side": "flat",
+    "reason": "直近の価格が下落しており、現在のlongポジションを維持する明確な根拠がないため"
+  },
+  {
+    "at": "2026-10-19T17:00:00+09:00",
+    "inputSha256": "3c4f262d43449feff13c2cfb3147224ae271f09473a8d3be9cd0de37c776a450",
+    "side": "flat",
+    "reason": "Price is consolidating at 157.8 after reaching a high of 159, lacking a clear breakout."
+  },
+  {
+    "at": "2026-10-20T17:00:00+09:00",
+    "inputSha256": "ff4907a1eee788aee04f81f22d1810a1a0af973baf1c1732a7bcb7754d43d070",
+    "side": "flat",
+    "reason": "直近の価格が下落を示す赤いローソク足を形成しており、明確な上昇または下降のブレイクアウトがないため、リスクを避けてポジションを持たない方が適切です。"
+  },
+  {
+    "at": "2026-10-21T17:00:00+09:00",
+    "inputSha256": "8f18e3a1047ca84433cffad573db538ad89ea749c270cf1e38929bea7abb4e8f",
+    "side": "flat",
+    "reason": "今日のローソク足が赤で下落しており、明確なトレンドやシグナルがないため、リスク回避のためポジションを持たないまま維持する。"
+  },
+  {
+    "at": "2026-10-22T17:00:00+09:00",
+    "inputSha256": "7c891669770e85286f81535e17fb6c75a6b7ec3046667d53ecd2a599b11ddf51",
+    "side": "flat",
+    "reason": "直近の価格が下落トレンドにあり、明確な反転のサインがないため"
+  },
+  {
+    "at": "2026-10-23T17:00:00+09:00",
+    "inputSha256": "319bbccf73dc87e308e3d5d498dd930233f28790d8c5dd38fc9be020ff825701",
+    "side": "flat",
+    "reason": "The price has been volatile with no consistent directional trend over the period, so a flat position avoids incurring transaction and holding costs."
+  },
+  {
+    "at": "2026-10-26T17:00:00+09:00",
+    "inputSha256": "49ddf7d90bc2e9304392def860ab05c82f8dec7e1b10a614c49a53bf7c96deaa",
+    "side": "flat",
+    "reason": "前回の取引がフラットであり、現在の価格に明確な上昇または下降トレンドが見られないため"
+  },
+  {
+    "at": "2026-10-27T17:00:00+09:00",
+    "inputSha256": "a2f0b20b1054486b05763f4eefe21de7aaed4b6e951eb5ed997571fecefee7bb",
+    "side": "flat",
+    "reason": "直近の下落トレンドが続き、リスク管理の観点からポジションを持たないことを選択した。"
+  },
+  {
+    "at": "2026-10-28T17:00:00+09:00",
+    "inputSha256": "162ea4de53e6dc406222978b8e2af7758b16fae7dc1d94592f9a895dbf5a7b95",
+    "side": "short",
+    "reason": "The current candle is a red candle, indicating the price closed lower than it opened, suggesting a bearish trend."
+  },
+  {
+    "at": "2026-10-29T17:00:00+09:00",
+    "inputSha256": "d54200e65bec9a8d3f341f9516be358fdf33087ee77b1098707565b1645e8379",
+    "side": "short",
+    "reason": "直近の価格が下落しており、現在のショートポジションと整合しているため。"
+  },
+  {
+    "at": "2026-10-30T17:00:00+09:00",
+    "inputSha256": "5ff09a675ad8ef02f2e9acac3d16cb4ca471d26f181d777291f0577648f58c22",
+    "side": "short",
+    "reason": "直近の価格が下落トレンドにあるため、現在のショートポジションを維持します。"
+  },
+  {
+    "at": "2026-11-02T17:00:00+09:00",
+    "inputSha256": "b76813ba29c9ec3e1efa6f7b1c5a9c3d3c2f207dcd0d39d981a5ec1dd6ec1557",
+    "side": "short",
+    "reason": "チャートが下落トレンドを示しているため。"
+  },
+  {
+    "at": "2026-11-04T17:00:00+09:00",
+    "inputSha256": "39909d1fa48912a191aa07e66fd3e1820db553ac5ae2c9470145a35616d5fe87",
+    "side": "short",
+    "reason": "直近の下落トレンドが続いているため、現在のショートポジションを維持する。"
+  },
+  {
+    "at": "2026-11-05T17:00:00+09:00",
+    "inputSha256": "40c1355421a8d9f75182d7dad3622a9f4e12687ae39b7a21cadf19188f695f86",
+    "side": "short",
+    "reason": "直近のローソク足が下落トレンドを示しているため、現在のshortポジションを継続します。"
+  },
+  {
+    "at": "2026-11-06T17:00:00+09:00",
+    "inputSha256": "7cd37d7b50a70bd52f8eb11f4e2b90ad902d4acb82ae61bf7f7856da5249e35f",
+    "side": "short",
+    "reason": "現在の価格は下落トレンドの中で小反発にとどまっており、下落トレンドが続く可能性が高いため、現在のショートポジションを維持します。"
+  },
+  {
+    "at": "2026-11-09T17:00:00+09:00",
+    "inputSha256": "9a99cb02fceac773dca3fa75bdb9a46fb835ee764ac377b5be4959b4aa34fa5f",
+    "side": "flat",
+    "reason": "現在のドル円が上昇トレンドにあり、ショートポジションを保有しているため、損失拡大を防ぐために決済する。"
+  },
+  {
+    "at": "2026-11-10T17:00:00+09:00",
+    "inputSha256": "cbb2a8053fff25d7e76e1fdcdab9a3e0059344dfbaee65270410bbb60bf2b626",
+    "side": "flat",
+    "reason": "Current price is consolidating with no strong directional momentum, aligning with the advice to avoid switching positions without clear justification."
+  },
+  {
+    "at": "2026-11-11T17:00:00+09:00",
+    "inputSha256": "961f836667d746be626b3c5f4576207fd7ff309eb45e2900c87c2550b585156f",
+    "side": "long",
+    "reason": "Today's candlestick is large and green, indicating strong bullish momentum."
+  },
+  {
+    "at": "2026-11-12T17:00:00+09:00",
+    "inputSha256": "92de8359130a16fef52ca099a0d538fe91cb29d10f7057cb7689b0f66c61afd9",
+    "side": "long",
+    "reason": "The price continues to show an upward trend with recent green candles, supporting the existing long position."
+  },
+  {
+    "at": "2026-11-13T17:00:00+09:00",
+    "inputSha256": "ddcf1660f508f650914c46aa95ccc72c4e1bbe62fb75bf2ae51e71f45f0f5681",
+    "side": "long",
+    "reason": "直近のチャートが上昇トレンドを示しているため、現在のドル買いポジションを維持します。"
+  },
+  {
+    "at": "2026-11-16T17:00:00+09:00",
+    "inputSha256": "d5c8d0fb69b261ac34528a99a884028529f30aeb96c4556716a81e7b107b0ca7",
+    "side": "flat",
+    "reason": "直近の4営業日が全て赤足であり、下落トレンドが続いているため、現在のlongポジションを決済する。"
+  },
+  {
+    "at": "2026-11-17T17:00:00+09:00",
+    "inputSha256": "01c3bb551a306fc915ff35bcc6265c4a09b1fff00f7ee3966189648d421ac6ce",
+    "side": "flat",
+    "reason": "直近の数日は下落傾向にあり、明確な反転のサインがないため、現状維持のフラットを選択する。"
+  },
+  {
+    "at": "2026-11-18T17:00:00+09:00",
+    "inputSha256": "86d3dfc2b648fb9d55acea13e7255936167e1805351c64655277c2ddbc71962f",
+    "side": "flat",
+    "reason": "直近の価格が高値圏にあり、明確な上昇シグナルがないため、リスク回避のためノーポジションを維持する。"
+  },
+  {
+    "at": "2026-11-19T17:00:00+09:00",
+    "inputSha256": "430138b407b2a81df68042919a248c1512b0bde69b38b757960dde3af32565db",
+    "side": "long",
+    "reason": "The price has been trending upwards throughout the period, and the most recent candle indicates a green close, showing continued bullish momentum."
+  },
+  {
+    "at": "2026-11-20T17:00:00+09:00",
+    "inputSha256": "f8f471228083d63657dc84a3c4ea5eccdb029e5ccec2a5602493f76d716b1392",
+    "side": "flat",
+    "reason": "The most recent candlestick shows a bearish close, indicating the price is declining."
+  },
+  {
+    "at": "2026-11-24T17:00:00+09:00",
+    "inputSha256": "5dc5a999a21a493eecc1f92f7d7907323d760d276f10ca9b6a6bc3a1db590b2d",
+    "side": "short",
+    "reason": "The price closed below the high of the previous day on November 24, indicating a rejection of the uptrend and suggesting a potential continuation of the downward movement."
+  },
+  {
+    "at": "2026-11-25T17:00:00+09:00",
+    "inputSha256": "91cdf315baf7cf3139ec08fb6c2c793ab2ac68d468c4221aa1ea4a1a55552316",
+    "side": "short",
+    "reason": "直近の下落はあるものの、過去数週間の上昇トレンドが続いているため、現在のショートポジションを維持する"
+  },
+  {
+    "at": "2026-11-26T17:00:00+09:00",
+    "inputSha256": "64b0da78778f9822bcd55702db19d582092dced07306eda6b030b6155e5c5ea7",
+    "side": "short",
+    "reason": "直近の価格が下落しており、現在のショートポジションを維持することで利益を伸ばせるためです。"
+  }
+]

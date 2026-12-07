@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fxbench-boj-daily"
+version = "0.1.0"
+description = "Reproducible daily FX inputs and BOJ-priced scoring from Bank of Japan FM08 data"
+requires-python = ">=3.11"
+dependencies = ["huggingface_hub", "pyarrow", "openai"]
+
+[project.optional-dependencies]
+hf = ["huggingface_hub", "pyarrow"]
+eval = ["openai"]
+
+[project.scripts]
+fxbench-boj-daily = "fxbench_boj_daily.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["fxbench_boj_daily*"]

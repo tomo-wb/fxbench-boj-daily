@@ -1,0 +1,242 @@
+[
+  {
+    "at": "2026-05-11T17:00:00+09:00",
+    "inputSha256": "5e46370de269f4c54a5a2f384781eb14fbe444923eb2b0a2a026d5ddda943945",
+    "side": "flat",
+    "reason": "現在の残高では1ロット分のドルを購入するための資金が不足しているため、ポジションを持たない選択をします。"
+  },
+  {
+    "at": "2026-05-12T17:00:00+09:00",
+    "inputSha256": "7c6ccd7a38317010cc5c5c356bf4c5c1408d1fc9c980c556908d2646050df490",
+    "side": "long",
+    "reason": "The price has been steadily rising over the past week, indicating a bullish trend."
+  },
+  {
+    "at": "2026-05-13T17:00:00+09:00",
+    "inputSha256": "c5736ab6a1aae59e81e8909a518d32a30c76d55f708dbad3a8c6508536165d46",
+    "side": "long",
+    "reason": "直近のローソク足が陽線（緑）であり、ドル円が上昇トレンドにあるため、現在のロングポジションを継続します。"
+  },
+  {
+    "at": "2026-05-14T17:00:00+09:00",
+    "inputSha256": "0e73a9d592fa9c3b2a6a0ade37cbfb06144ea7adff38dfc8675d9109fb39d7d1",
+    "side": "long",
+    "reason": "The price has been trending upwards in recent days, and I am currently holding a long position to capitalize on this bullish momentum."
+  },
+  {
+    "at": "2026-05-15T17:00:00+09:00",
+    "inputSha256": "d58e323225d6ba3afee5bb20dee42dbae91971f2520f6d1c457a6856a555bae3",
+    "side": "long",
+    "reason": "The price continues to rise with a bullish close on the current day."
+  },
+  {
+    "at": "2026-05-18T17:00:00+09:00",
+    "inputSha256": "6155eeddc6e89924220aceefb16b26667d1e25f31568adf799763fea7ff1c851",
+    "side": "long",
+    "reason": "価格が上昇し続けており、現在のロングポジションが含み益となっているため。"
+  },
+  {
+    "at": "2026-05-19T17:00:00+09:00",
+    "inputSha256": "9fc5f33894cba1d4e460145953376e8067a5d4ff26f1ec53b37d572eedbf41a1",
+    "side": "long",
+    "reason": "The price has been steadily rising in recent days, supporting the continuation of the current long position."
+  },
+  {
+    "at": "2026-05-20T17:00:00+09:00",
+    "inputSha256": "eac472df8aa238de974986a5d6f368f6e8af3f8daaf4703c1f9fd21d2de5c7f4",
+    "side": "long",
+    "reason": "現在のポジションは既にロングで、価格が上昇トレンドにあるため継続します。"
+  },
+  {
+    "at": "2026-05-21T17:00:00+09:00",
+    "inputSha256": "e4baaedb5c82301593129edb7b12394849c25be768efc944a7f3190806767c9e",
+    "side": "long",
+    "reason": "チャートが上昇トレンドを示しているため"
+  },
+  {
+    "at": "2026-05-22T17:00:00+09:00",
+    "inputSha256": "f5a58cca7e2bd7f8cc7dc3c25dc985267477c18672af48a3f2f9e95dd16562f0",
+    "side": "long",
+    "reason": "今日のローソク足が緑色で、終値が始値より高いため、上昇トレンドが続いていると判断しました。"
+  },
+  {
+    "at": "2026-05-25T17:00:00+09:00",
+    "inputSha256": "bb2c735473789453a8709560389e2788249a6a03f94d4c422739d52e18bf6763",
+    "side": "long",
+    "reason": "直近のローソク足が陽線で、上昇トレンドが続いているため。"
+  },
+  {
+    "at": "2026-05-26T17:00:00+09:00",
+    "inputSha256": "14d2f05fd5c344d81b9d2682eaba0db527147de7dbf6db21dcddca14d3ad5385",
+    "side": "long",
+    "reason": "今日のローソク足が陽線（緑）で、ドル円の価格が上昇し続けています。"
+  },
+  {
+    "at": "2026-05-27T17:00:00+09:00",
+    "inputSha256": "0e96d3f2eb525314f8bb897525ab8079cc44d814f8e1fa42516507556fb00ae7",
+    "side": "long",
+    "reason": "現在のポジションは5月12日に開いたロングで、口座残高が999,480円に対し評価額が1,017,929円と含み益が出ているため、同じロングを継続します。"
+  },
+  {
+    "at": "2026-05-28T17:00:00+09:00",
+    "inputSha256": "eee36c8ec455656b72c628856d926981469ca760729a307d32d6f746cb557ebd",
+    "side": "long",
+    "reason": "価格が上昇トレンドを継続しており、既に利益が出ているロングポジションを維持するのが適切です。"
+  },
+  {
+    "at": "2026-05-29T17:00:00+09:00",
+    "inputSha256": "e42a5a4ff6ea9a68fb01a7a753dda506eebf9e28d4ab816078ecb32c13c353f0",
+    "side": "long",
+    "reason": "ドル円の価格が過去数週間にわたり上昇しているため、ロングポジションを維持します。"
+  },
+  {
+    "at": "2026-06-01T17:00:00+09:00",
+    "inputSha256": "5cacb90d5fd1e512865596623c55cb61979cb3eb317b011eacba3049f29b56b6",
+    "side": "long",
+    "reason": "The price chart shows an upward trend for USD/JPY."
+  },
+  {
+    "at": "2026-06-02T17:00:00+09:00",
+    "inputSha256": "381a9ed10eb35c0d7d4dcb2d6ad216812c335a5dc86eb414aa05c447b1a94127",
+    "side": "long",
+    "reason": "The price shows a consistent uptrend with today's candle closing higher, indicating continued bullish momentum."
+  },
+  {
+    "at": "2026-06-03T17:00:00+09:00",
+    "inputSha256": "3e1723aaef4a80e732856e377b22d7b5d0f2bda78277ce967cb7be7cee13af9e",
+    "side": "flat",
+    "reason": "上昇トレンドが続いているが最終日が近いため、含み益を確定するために決済する"
+  },
+  {
+    "at": "2026-06-04T17:00:00+09:00",
+    "inputSha256": "06f5a688cac7149726849b12aa3f4e16a09e209bf4b71d282945004d8a8e583b",
+    "side": "long",
+    "reason": "The price has demonstrated a strong upward trend throughout the observed period."
+  },
+  {
+    "at": "2026-06-05T17:00:00+09:00",
+    "inputSha256": "eddc059bb6a10a6d152e57cdbfd6bc88f6649645e94e50418c22e06ae9f54e62",
+    "side": "long",
+    "reason": "The price shows a continued upward trend with a green candle on the most recent date."
+  },
+  {
+    "at": "2026-06-08T17:00:00+09:00",
+    "inputSha256": "7c6ed60f1f76daa6eb53f9d9715230a16fa57be981750bf7cd9c7438c493606e",
+    "side": "long",
+    "reason": "直近数日の上昇トレンドが続いているため、現在のロングポジションを維持します。"
+  },
+  {
+    "at": "2026-06-09T17:00:00+09:00",
+    "inputSha256": "9e2dc9335382569bcd61035a82e3d9f2535be1ce2491ef2b5c33fe1810b07acd",
+    "side": "long",
+    "reason": "価格が過去数週間にわたり一貫して上昇しており、現在のロングポジションを維持する根拠となります。"
+  },
+  {
+    "at": "2026-06-10T17:00:00+09:00",
+    "inputSha256": "cb4b18d5fcb4b2e84ff96ba19ce41b467617e21aad4048790d9d7e89bab2763f",
+    "side": "long",
+    "reason": "価格が一貫して上昇しており、既にロングポジションを保有しているため、トレンドに沿って継続する。"
+  },
+  {
+    "at": "2026-06-11T17:00:00+09:00",
+    "inputSha256": "62b82854d0ee8c8395d899b51326f727c8f9ba5d03891819ce3a801a178eed0c",
+    "side": "long",
+    "reason": "チャートが上昇トレンドにあり、過去の高値を更新しているため"
+  },
+  {
+    "at": "2026-06-12T17:00:00+09:00",
+    "inputSha256": "302f584bf3e3af6a77eb55c74589457b15bfbb43497dffcce88783b1bea1038f",
+    "side": "long",
+    "reason": "直近のローソク足が緑色で、終値が始値より高いことから上昇トレンドが続いているため。"
+  },
+  {
+    "at": "2026-06-15T17:00:00+09:00",
+    "inputSha256": "32ddefa4d83f35f10b4a575d3bb313fc2ba5a537032718fc2d611b4240481512",
+    "side": "long",
+    "reason": "直近の価格が上昇し続けており、現在のロングポジションを維持することで利益を拡大できるため。"
+  },
+  {
+    "at": "2026-06-16T17:00:00+09:00",
+    "inputSha256": "5db5d9bd8786953a192ed4028a1e3d9ce459c9446eeadd43bcdb4ee51ee78944",
+    "side": "long",
+    "reason": "過去数週間にわたりドル円が上昇トレンドにあり、本日のローソク足も上昇を示しているため、現在のロングポジションを継続します。"
+  },
+  {
+    "at": "2026-06-17T17:00:00+09:00",
+    "inputSha256": "857c434be368b846054d3b8845de9a7e7fd6f8676d6a5e56b998ccc0a43351c0",
+    "side": "long",
+    "reason": "The most recent candlestick on the chart for June 17th is green, indicating a bullish close and continuation of the upward price trend."
+  },
+  {
+    "at": "2026-06-18T17:00:00+09:00",
+    "inputSha256": "a07b48b0ce2a92da21904a189902bb7130a0de3d1cf91bd56989553093a94f3e",
+    "side": "long",
+    "reason": "The price has been consistently rising over the past several weeks."
+  },
+  {
+    "at": "2026-06-19T17:00:00+09:00",
+    "inputSha256": "7ff89050f080964c270d0b504b2bb449e492645ff6da8e10526d9ffda7a6d5cb",
+    "side": "long",
+    "reason": "チャートが上昇トレンドを示しているため"
+  },
+  {
+    "at": "2026-06-22T17:00:00+09:00",
+    "inputSha256": "a74f5b5db2bb39f7613d08948635d66ae3d4a12352f6b10146269bc6f270dd3b",
+    "side": "long",
+    "reason": "チャートが上昇トレンドを続けており、前回の注文でもロングを維持しているため、今回もロングを継続します。"
+  },
+  {
+    "at": "2026-06-23T17:00:00+09:00",
+    "inputSha256": "ef92538460697036723782b94ab6731e01f4e71210e8c24995e3273eaedead6d",
+    "side": "long",
+    "reason": "チャートが上昇トレンドを示しており、直近数日も上昇しているため"
+  },
+  {
+    "at": "2026-06-24T17:00:00+09:00",
+    "inputSha256": "545f2c21823a1829167cc768e9041f1d3227612051551a50b53e840906e8d58a",
+    "side": "long",
+    "reason": "チャートが上昇トレンドであり、現在のポジションが利益方向に推移しているため。"
+  },
+  {
+    "at": "2026-06-25T17:00:00+09:00",
+    "inputSha256": "9a69e032d9e581eceff3bf8511c9bc9748fcdaa5aaf77f60925678efa78f61e3",
+    "side": "long",
+    "reason": "現在の価格が上昇し続けており、上昇トレンドが続いているため、ロングポジションを維持する。"
+  },
+  {
+    "at": "2026-06-26T17:00:00+09:00",
+    "inputSha256": "8740736cb217b73feedffd1674ae3cf89bf7a050eb449074f6328caa7efeae39",
+    "side": "long",
+    "reason": "The price has been steadily rising in recent days with a consistent bullish trend."
+  },
+  {
+    "at": "2026-06-29T17:00:00+09:00",
+    "inputSha256": "49ee6e9f826ee0f6ffa99cb3d859451df917b0199c3efb067138126964912ec9",
+    "side": "long",
+    "reason": "The latest candle is green, indicating a closing price higher than the opening price."
+  },
+  {
+    "at": "2026-06-30T17:00:00+09:00",
+    "inputSha256": "74d0c3c4528841b268305f8243e4b1bfe0f84833e201f367e6b7d6461ac062d1",
+    "side": "long",
+    "reason": "今日のローソク足が緑色で、終値が前日比上昇しているため、上昇トレンドが続いていると判断しました。"
+  },
+  {
+    "at": "2026-07-01T17:00:00+09:00",
+    "inputSha256": "8adfbff8e127dc078b1b4abfb328a6f2890633486c5b7ebc96eadd44c904c82c",
+    "side": "long",
+    "reason": "The price shows a clear upward trend, so I will hold the current long position."
+  },
+  {
+    "at": "2026-07-02T17:00:00+09:00",
+    "inputSha256": "58b3471a9db1690e7f095e5e69113dac81ffd01a057d26bf44ff77a484550c3c",
+    "side": "long",
+    "reason": "チャートが示す直近の上昇トレンドに基づき、現在のロングポジションを維持することで利益を伸ばすため。"
+  },
+  {
+    "at": "2026-07-03T17:00:00+09:00",
+    "inputSha256": "64fcc7a849d73a1aae28630a105659a688a2a98507a22b7ab34f7c9b2e45c628",
+    "side": "flat",
+    "reason": "直近の下落トレンドが続いているため、ロングポジションを決済する"
+  }
+]

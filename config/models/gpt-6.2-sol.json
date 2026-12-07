@@ -1,0 +1,8 @@
+{
+  "class_path": "fxbench_boj_daily.lm.TradingChatLM",
+  "init_args": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "journal_directory": "runs/model-cache/gpt-6.2-sol"
+  }
+}

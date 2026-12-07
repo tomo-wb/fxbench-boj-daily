@@ -1,0 +1,8 @@
+{
+  "class_path": "fxbench_boj_daily.lm.TradingChatLM",
+  "init_args": {
+    "provider": "openai",
+    "model": "gpt-5-mini-2025-08-07",
+    "journal_directory": "runs/model-cache/gpt-5-mini-2025-08-07"
+  }
+}

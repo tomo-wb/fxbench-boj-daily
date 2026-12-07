@@ -1,0 +1,8 @@
+{
+  "class_path": "fxbench_boj_daily.lm.TradingChatLM",
+  "init_args": {
+    "provider": "sarashina",
+    "model": "sarashina3.2-mini-thinking",
+    "journal_directory": "runs/model-cache/sarashina3.2-mini-thinking"
+  }
+}

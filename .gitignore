@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+runs/
+
+# データは Hugging Face が正本（公開リポジトリには置かない）
+/raw/
+/rates/
+/inputs/

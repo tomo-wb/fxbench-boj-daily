@@ -1,0 +1,212 @@
+[
+  {
+    "at": "2026-10-06T17:00:00+09:00",
+    "inputSha256": "59af9524b0f327f99fa92f589aab1ea956ddd0e9c93c869e587128e5e26d68a9",
+    "side": "flat",
+    "reason": "直近の価格変動に明確なブレイクアウトや反転のシグナルがなく、リスク回避の観点からポジションを持たない方が適切であるため。"
+  },
+  {
+    "at": "2026-10-07T17:00:00+09:00",
+    "inputSha256": "624406b008e9039590a6fe8605bb09eb55a1c125e8967990a5c307e0ba391f21",
+    "side": "long",
+    "reason": "ドル円が過去数週間にわたり上昇傾向にあるため、買いポジションを取る。"
+  },
+  {
+    "at": "2026-10-08T17:00:00+09:00",
+    "inputSha256": "3d577efe669f653b7b69d39a992785d55c4b595461fc2791f561f11711ba4518",
+    "side": "long",
+    "reason": "直近の10/8のローソク足が陽線（緑）で、上昇トレンドが続いているため。"
+  },
+  {
+    "at": "2026-10-09T17:00:00+09:00",
+    "inputSha256": "57987a94aa78d9a177984b736737dd7fa385134a09214a5d99f344ea8e3f1bb3",
+    "side": "long",
+    "reason": "今日のローソク足が陽線（緑）で、上昇トレンドが続いていることを示しています。"
+  },
+  {
+    "at": "2026-10-13T17:00:00+09:00",
+    "inputSha256": "151f0b2189f800dd7ef19a6dc3a357a0d33af3bb15ce71df5e443e64653a9eac",
+    "side": "flat",
+    "reason": "The price has been declining for the last few days, indicating a recent downtrend against the current long position."
+  },
+  {
+    "at": "2026-10-14T17:00:00+09:00",
+    "inputSha256": "0ad56549675212850cf548764f4312af8d563c31470b33e9ae91a36efff0930a",
+    "side": "flat",
+    "reason": "直近の価格が横ばいで明確な上昇・下降トレンドがなく、リスクを避けるため"
+  },
+  {
+    "at": "2026-10-15T17:00:00+09:00",
+    "inputSha256": "1cbb0fda76a59e513037c40fe088f67c1fe20ec561d50df2f6ec76f497f31ef9",
+    "side": "flat",
+    "reason": "直近の2営業日で価格が下落しており、明確な上昇シグナルがないため、ポジションは持たずにフラットを維持します。"
+  },
+  {
+    "at": "2026-10-16T17:00:00+09:00",
+    "inputSha256": "9d1c0cc97f81635a78159a70322763b0d298bf195352fa18e044d8579d1e167e",
+    "side": "short",
+    "reason": "直近の2営業日で価格が下落しているため"
+  },
+  {
+    "at": "2026-10-19T17:00:00+09:00",
+    "inputSha256": "3c4f262d43449feff13c2cfb3147224ae271f09473a8d3be9cd0de37c776a450",
+    "side": "long",
+    "reason": "The most recent candlestick (October 19) is teal, indicating an upward price movement, meaning the dollar is strengthening against the yen. As a short seller, this position is losing money and should be closed to avoid further losses."
+  },
+  {
+    "at": "2026-10-20T17:00:00+09:00",
+    "inputSha256": "ff4907a1eee788aee04f81f22d1810a1a0af973baf1c1732a7bcb7754d43d070",
+    "side": "long",
+    "reason": "今日のローソク足が緑色で、前日からの上値更新が続いているため、現在のロングポジションを継続します。"
+  },
+  {
+    "at": "2026-10-21T17:00:00+09:00",
+    "inputSha256": "8f18e3a1047ca84433cffad573db538ad89ea749c270cf1e38929bea7abb4e8f",
+    "side": "flat",
+    "reason": "The most recent two days of price action show a bearish close (red candlesticks), indicating the market is moving downward, which contradicts the favorable conditions for my current long position."
+  },
+  {
+    "at": "2026-10-22T17:00:00+09:00",
+    "inputSha256": "7c891669770e85286f81535e17fb6c75a6b7ec3046667d53ecd2a599b11ddf51",
+    "side": "flat",
+    "reason": "直近の下落は一時的な調整であり、明確なトレンド転換のサインがないため、ポジションを持たない状態を維持する。"
+  },
+  {
+    "at": "2026-10-23T17:00:00+09:00",
+    "inputSha256": "319bbccf73dc87e308e3d5d498dd930233f28790d8c5dd38fc9be020ff825701",
+    "side": "flat",
+    "reason": "明確なトレンドがなく、前日もflatだったため、リスク回避のためflatを維持します。"
+  },
+  {
+    "at": "2026-10-26T17:00:00+09:00",
+    "inputSha256": "49ddf7d90bc2e9304392def860ab05c82f8dec7e1b10a614c49a53bf7c96deaa",
+    "side": "flat",
+    "reason": "直近の価格変動が小さく、明確なトレンド転換のシグナルがないため、前回の'flat'を継続します。"
+  },
+  {
+    "at": "2026-10-27T17:00:00+09:00",
+    "inputSha256": "a2f0b20b1054486b05763f4eefe21de7aaed4b6e951eb5ed997571fecefee7bb",
+    "side": "flat",
+    "reason": "The recent price movement is modest and lacks a distinct breakout level to justify opening a new position."
+  },
+  {
+    "at": "2026-10-28T17:00:00+09:00",
+    "inputSha256": "162ea4de53e6dc406222978b8e2af7758b16fae7dc1d94592f9a895dbf5a7b95",
+    "side": "long",
+    "reason": "Price has closed higher after hitting a recent support level."
+  },
+  {
+    "at": "2026-10-29T17:00:00+09:00",
+    "inputSha256": "d54200e65bec9a8d3f341f9516be358fdf33087ee77b1098707565b1645e8379",
+    "side": "long",
+    "reason": "直近の数日で回復傾向にあるため、現在のポジションを維持します。"
+  },
+  {
+    "at": "2026-10-30T17:00:00+09:00",
+    "inputSha256": "5ff09a675ad8ef02f2e9acac3d16cb4ca471d26f181d777291f0577648f58c22",
+    "side": "long",
+    "reason": "直近の上昇トレンドが続いているため、現在の買いポジションを維持します。"
+  },
+  {
+    "at": "2026-11-02T17:00:00+09:00",
+    "inputSha256": "b76813ba29c9ec3e1efa6f7b1c5a9c3d3c2f207dcd0d39d981a5ec1dd6ec1557",
+    "side": "flat",
+    "reason": "チャートが下落トレンドを示しており、現在の買いポジションを維持する明確な根拠がないため。"
+  },
+  {
+    "at": "2026-11-04T17:00:00+09:00",
+    "inputSha256": "39909d1fa48912a191aa07e66fd3e1820db553ac5ae2c9470145a35616d5fe87",
+    "side": "long",
+    "reason": "直近の価格が前日比で上昇しており、上昇トレンドが続いているため"
+  },
+  {
+    "at": "2026-11-05T17:00:00+09:00",
+    "inputSha256": "40c1355421a8d9f75182d7dad3622a9f4e12687ae39b7a21cadf19188f695f86",
+    "side": "flat",
+    "reason": "直近の価格が下落しており、明確な上昇サインがないため、現在のロングポジションを維持せず、取引を控える。"
+  },
+  {
+    "at": "2026-11-06T17:00:00+09:00",
+    "inputSha256": "7cd37d7b50a70bd52f8eb11f4e2b90ad902d4acb82ae61bf7f7856da5249e35f",
+    "side": "flat",
+    "reason": "現在のチャートは明確な上昇トレンドを示しておらず、下落トレンドの継続または調整局面にあるため、リスクを避けてノーポジションを維持する。"
+  },
+  {
+    "at": "2026-11-09T17:00:00+09:00",
+    "inputSha256": "9a99cb02fceac773dca3fa75bdb9a46fb835ee764ac377b5be4959b4aa34fa5f",
+    "side": "short",
+    "reason": "直近のローソク足が赤色で下落トレンドが続いているため。"
+  },
+  {
+    "at": "2026-11-10T17:00:00+09:00",
+    "inputSha256": "cbb2a8053fff25d7e76e1fdcdab9a3e0059344dfbaee65270410bbb60bf2b626",
+    "side": "flat",
+    "reason": "直近の価格が上昇傾向にあり、ショートポジションを維持する根拠がないため。"
+  },
+  {
+    "at": "2026-11-11T17:00:00+09:00",
+    "inputSha256": "961f836667d746be626b3c5f4576207fd7ff309eb45e2900c87c2550b585156f",
+    "side": "long",
+    "reason": "The most recent candlestick is green, indicating the price closed higher today."
+  },
+  {
+    "at": "2026-11-12T17:00:00+09:00",
+    "inputSha256": "92de8359130a16fef52ca099a0d538fe91cb29d10f7057cb7689b0f66c61afd9",
+    "side": "long",
+    "reason": "Today's candle is green, indicating the price closed higher, continuing the recent uptrend."
+  },
+  {
+    "at": "2026-11-13T17:00:00+09:00",
+    "inputSha256": "ddcf1660f508f650914c46aa95ccc72c4e1bbe62fb75bf2ae51e71f45f0f5681",
+    "side": "long",
+    "reason": "直近の価格が上昇トレンドにあり、現在のドル円のポジションを維持すべきと判断したためです。"
+  },
+  {
+    "at": "2026-11-16T17:00:00+09:00",
+    "inputSha256": "d5c8d0fb69b261ac34528a99a884028529f30aeb96c4556716a81e7b107b0ca7",
+    "side": "long",
+    "reason": "直近の価格が上昇し続けており、現在の買いポジションを維持するのが適切です。"
+  },
+  {
+    "at": "2026-11-17T17:00:00+09:00",
+    "inputSha256": "01c3bb551a306fc915ff35bcc6265c4a09b1fff00f7ee3966189648d421ac6ce",
+    "side": "flat",
+    "reason": "直近の価格が下落しており、含み益を確定するため"
+  },
+  {
+    "at": "2026-11-18T17:00:00+09:00",
+    "inputSha256": "86d3dfc2b648fb9d55acea13e7255936167e1805351c64655277c2ddbc71962f",
+    "side": "flat",
+    "reason": "チャートは上昇トレンドにあるものの、直近の足は下落しており、明確なブレイクアウトや強い買いシグナルがないため、リスク回避のためノーポジションを維持する。"
+  },
+  {
+    "at": "2026-11-19T17:00:00+09:00",
+    "inputSha256": "430138b407b2a81df68042919a248c1512b0bde69b38b757960dde3af32565db",
+    "side": "long",
+    "reason": "The price closed higher on the last trading day, indicating continued bullish momentum."
+  },
+  {
+    "at": "2026-11-20T17:00:00+09:00",
+    "inputSha256": "f8f471228083d63657dc84a3c4ea5eccdb029e5ccec2a5602493f76d716b1392",
+    "side": "flat",
+    "reason": "本日のローソク足が赤色で下落して閉じており、上昇トレンドが弱まっているため、現在のロングポジションを決済する。"
+  },
+  {
+    "at": "2026-11-24T17:00:00+09:00",
+    "inputSha256": "5dc5a999a21a493eecc1f92f7d7907323d760d276f10ca9b6a6bc3a1db590b2d",
+    "side": "flat",
+    "reason": "The price is consolidating around the upper resistance level of the yearly range, indicating unclear directional momentum."
+  },
+  {
+    "at": "2026-11-25T17:00:00+09:00",
+    "inputSha256": "91cdf315baf7cf3139ec08fb6c2c793ab2ac68d468c4221aa1ea4a1a55552316",
+    "side": "short",
+    "reason": "The price has been declining for the last two days, showing bearish momentum as it approaches the support level."
+  },
+  {
+    "at": "2026-11-26T17:00:00+09:00",
+    "inputSha256": "64b0da78778f9822bcd55702db19d582092dced07306eda6b030b6155e5c5ea7",
+    "side": "short",
+    "reason": "直近の価格推移が下落しており、現在のショートポジションを維持することで含み益を伸ばすことができるからです。"
+  }
+]

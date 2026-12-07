@@ -1,0 +1,242 @@
+[
+  {
+    "at": "2026-05-11T17:00:00+09:00",
+    "inputSha256": "aab47459a64eaad1e7fb60e9e5efbdf2bfcd9f9f1b92580f821ac8b4f7be62e4",
+    "side": "long",
+    "reason": "最近の価格が上昇トレンドにあり、直近数日で上昇が続いているため"
+  },
+  {
+    "at": "2026-05-12T17:00:00+09:00",
+    "inputSha256": "5db6a6537a4b938d16110664fa3152c9f00116f69b6d6f4088850729760343c3",
+    "side": "short",
+    "reason": "今日のローソク足が赤で、前日比下落しているため"
+  },
+  {
+    "at": "2026-05-13T17:00:00+09:00",
+    "inputSha256": "74f0e7d175b5f1f84b4ccb37f4078b7a761c3b40891e0fc7ca3ea5b436e294ab",
+    "side": "short",
+    "reason": "今日のローソク足が赤色で、価格が下落しているため、現在のショートポジションを維持することが適切です。"
+  },
+  {
+    "at": "2026-05-14T17:00:00+09:00",
+    "inputSha256": "5b580fef3be0d3d3f8eff73cfdb8f1473374fdc4d9371399697d54ef0246c20b",
+    "side": "short",
+    "reason": "直近のローソク足が赤色で下落を示しており、現在のショートポジションを継続する根拠となっています。"
+  },
+  {
+    "at": "2026-05-15T17:00:00+09:00",
+    "inputSha256": "9c403f0d4323cdbac9c512a2f252a3c2046789f6ca620f69eba41346f4e8d091",
+    "side": "short",
+    "reason": "直近の数日にわたり価格が一貫して下落しており、現在のショートポジションを継続することがトレンドに沿っています。"
+  },
+  {
+    "at": "2026-05-18T17:00:00+09:00",
+    "inputSha256": "7014591aaebe87bef816b055d418e72201e10d2311a67f01cc812412efe2e77f",
+    "side": "short",
+    "reason": "直近の価格が下落しているため、ショートポジションを継続します。"
+  },
+  {
+    "at": "2026-05-19T17:00:00+09:00",
+    "inputSha256": "df71811b087658a3f63d70898a7d4d77bdaa246e2a5931b46790623ac96bb249",
+    "side": "short",
+    "reason": "The price has been consistently decreasing, confirming the downtrend that supports the current short position."
+  },
+  {
+    "at": "2026-05-20T17:00:00+09:00",
+    "inputSha256": "0e783b0f974fb4bb3676475db8617dbf969663082984caf8b7a81b39564dab7e",
+    "side": "short",
+    "reason": "The price has been consistently declining since the short position was opened on May 12th."
+  },
+  {
+    "at": "2026-05-21T17:00:00+09:00",
+    "inputSha256": "3a82639c5d910ae60424082dd0ad6783e762556253e4d3f560f7322b7184787b",
+    "side": "short",
+    "reason": "直近の下落トレンドが続いており、サポート付近での小幅な反発に過ぎないため、現在のショートポジションを維持します。"
+  },
+  {
+    "at": "2026-05-22T17:00:00+09:00",
+    "inputSha256": "33faf86fe8820cd1b948217ee1fa8ba0c478ce1cb1b35417403c1056dbe31f99",
+    "side": "short",
+    "reason": "The price remains below the May 12 high and continues to close lower, supporting the continuation of the short position."
+  },
+  {
+    "at": "2026-05-25T17:00:00+09:00",
+    "inputSha256": "77b91d527d6e11c51e522f7b200df11410440440c7ce11de21745d1422c1a2ff",
+    "side": "short",
+    "reason": "ユーロドルは5月12日にショートエントリーした後、一貫して下落しており、現在も下落トレンドが続いているため。"
+  },
+  {
+    "at": "2026-05-26T17:00:00+09:00",
+    "inputSha256": "c07c0322c4805fc82c27eec3a7775d1f6ca7e8d5f45dc96e23fd0ff1ce3e88a8",
+    "side": "flat",
+    "reason": "The most recent candle on May 26 is green, indicating an upward price movement, which would result in losses on the current short position."
+  },
+  {
+    "at": "2026-05-27T17:00:00+09:00",
+    "inputSha256": "ba0b4135123e5e69a313a82971826ee3e729059a44be6a87a83713fcdeb973df",
+    "side": "short",
+    "reason": "価格が下落トレンドにあるため。"
+  },
+  {
+    "at": "2026-05-28T17:00:00+09:00",
+    "inputSha256": "9bed6797a6fb0b305e3c51c5138a461f47c59c65ef24aceccee8e0fb72066c26",
+    "side": "short",
+    "reason": "直近の価格が下落トレンドにあるため、現在のショートポジションを継続する。"
+  },
+  {
+    "at": "2026-05-29T17:00:00+09:00",
+    "inputSha256": "2752253db7cf4f6aa00a5b18b5f770e48805feab4eb133a70789e8f1eb9064f1",
+    "side": "short",
+    "reason": "The price has been consistently declining over the past weeks, supporting the continuation of the short position."
+  },
+  {
+    "at": "2026-06-01T17:00:00+09:00",
+    "inputSha256": "d55649f86d3c987bf744952afd9bbf82b4533a5849cbd7187643a15e0b0146d7",
+    "side": "flat",
+    "reason": "The most recent candlestick (June 1st) is green, showing the EUR/USD price rose, which contradicts the held short position."
+  },
+  {
+    "at": "2026-06-02T17:00:00+09:00",
+    "inputSha256": "e55ed423e97dbba05ac978233644edda9533ee651d26124cf499cc92fc317f6a",
+    "side": "flat",
+    "reason": "直近の価格変動が小さく、明確なシグナルがないためflatを維持します。"
+  },
+  {
+    "at": "2026-06-03T17:00:00+09:00",
+    "inputSha256": "ad9c331798bb701021d46d0b3470ca2ec3e09eb714672380aef092e839be26b8",
+    "side": "flat",
+    "reason": "直近の価格が下落しており、明確な反転のサインがないため、現在のポジションを維持せずフラットを選択する。"
+  },
+  {
+    "at": "2026-06-04T17:00:00+09:00",
+    "inputSha256": "9d2a424cc2269c224d560341433ff2de6e80ef1225dfbe06d22c11888a885808",
+    "side": "short",
+    "reason": "The most recent candlestick (June 4) is a red candle, indicating a bearish close and downward price movement."
+  },
+  {
+    "at": "2026-06-05T17:00:00+09:00",
+    "inputSha256": "532b52b66067cedde899f5a1b27093bcd4302204c2a3cb79e8a091278359cd02",
+    "side": "flat",
+    "reason": "The price has bounced from its recent low on June 3rd and is moving higher, indicating weakness in the downtrend and suggesting a reversal that would reverse my current short position."
+  },
+  {
+    "at": "2026-06-08T17:00:00+09:00",
+    "inputSha256": "c55ef59ce67ce16dd07c3ad72b2478dd5aedb43b61b861ad1f4a6e90cb359e1f",
+    "side": "short",
+    "reason": "Recent downward price movement suggests continuation of the bearish trend."
+  },
+  {
+    "at": "2026-06-09T17:00:00+09:00",
+    "inputSha256": "e70f4aac9efc8b02ea92bc4d8d0a35c05504ddabe288c5b06f59f30d66341d6a",
+    "side": "long",
+    "reason": "直近の価格が上昇し、ショートポジションが含み損となっているため、ポジションをクローズして損失を確定させる必要がある。"
+  },
+  {
+    "at": "2026-06-10T17:00:00+09:00",
+    "inputSha256": "681e85dfffd4485381fbdcfd045a9be18baab05e2d8e3c598bb46b982b1ccadf",
+    "side": "long",
+    "reason": "The most recent candle (June 10) is bullish green, indicating continued upward momentum."
+  },
+  {
+    "at": "2026-06-11T17:00:00+09:00",
+    "inputSha256": "e0d2ed6ec05c1a1b17e048b5735c1b992a010819581e4c2287fec894185aea25",
+    "side": "long",
+    "reason": "直近のローソク足が陽線（緑）で、価格が上昇したことから、現在のロングポジションを継続する根拠となります。"
+  },
+  {
+    "at": "2026-06-12T17:00:00+09:00",
+    "inputSha256": "9b3f4b568785bb3136de3485d2b92f906707383d9f8a808d63d9b9858ce02203",
+    "side": "short",
+    "reason": "直近の価格が下落トレンドにあり、終値が前日比で下がっているため、ショートに切り替えることで利益を得られる可能性があると判断した。"
+  },
+  {
+    "at": "2026-06-15T17:00:00+09:00",
+    "inputSha256": "79e93fc11c8d28f16e6378176459bc4a2457a9fab166dc41f9a3f5ad39b9a847",
+    "side": "flat",
+    "reason": "The price closed higher on the final candle, indicating a bullish reversal against my short position."
+  },
+  {
+    "at": "2026-06-16T17:00:00+09:00",
+    "inputSha256": "54eff62c6a5e0bd4134f85a0e96555ebcb7a3044dc42cfffd608027d0fffcd40",
+    "side": "long",
+    "reason": "The price has formed a bullish reversal pattern, closing higher on June 16 after bouncing off the recent low."
+  },
+  {
+    "at": "2026-06-17T17:00:00+09:00",
+    "inputSha256": "2ae13b986764d1b8dde3c32acdf7080b2cf3b8714018aa0b62e6b3c8acf939be",
+    "side": "flat",
+    "reason": "直近の2日間にわたり、ユーロドルレートが下落トレンドを継続している"
+  },
+  {
+    "at": "2026-06-18T17:00:00+09:00",
+    "inputSha256": "870bf018c4202fcbcb7ded4a4d9f5882e7fcf1f1f310fb390e4bcbe961f746df",
+    "side": "short",
+    "reason": "直近の価格が下落トレンドを示しているため"
+  },
+  {
+    "at": "2026-06-19T17:00:00+09:00",
+    "inputSha256": "d828a2b9542dc5ab5e22c5456c05115a2da8376ec7270392385c3dba00e272f6",
+    "side": "short",
+    "reason": "The EUR/USD price has followed a consistent downward trend over the past several weeks, justifying the continuation of the existing short position."
+  },
+  {
+    "at": "2026-06-22T17:00:00+09:00",
+    "inputSha256": "906c08cb9514a7bcf24bebfb049d788e47cf856b6a9380eb20f0ddaec5d4e0b4",
+    "side": "short",
+    "reason": "価格が6月18日以降一貫して下落しており、現在のショートポジションが利益を上げているため継続します。"
+  },
+  {
+    "at": "2026-06-23T17:00:00+09:00",
+    "inputSha256": "4d012d92472ec7eb2aaafba2dff44a937c410f20f68eb9e09e30b2797050bf83",
+    "side": "flat",
+    "reason": "今日のローソク足が赤色で、価格がチャート上で最安値付近にあるため、下落トレンドが終了したと判断し、ショートポジションを決済します。"
+  },
+  {
+    "at": "2026-06-24T17:00:00+09:00",
+    "inputSha256": "b3568fd6becc055abc5500d04738aece9b4262962cf1f565440d28eafb28fa28",
+    "side": "short",
+    "reason": "価格が下落トレンドにあるため、ショートポジションを取る。"
+  },
+  {
+    "at": "2026-06-25T17:00:00+09:00",
+    "inputSha256": "6b044f6747d7038a6b77c0b5b2bb312228c4ec85a5f8dc470b4be319b54239b3",
+    "side": "flat",
+    "reason": "The price shows a bullish reversal with a green candle on June 25th, indicating a potential bounce from the support level where the current short position was opened."
+  },
+  {
+    "at": "2026-06-26T17:00:00+09:00",
+    "inputSha256": "bb280d1ee41958b3838b8bacf618913e3f34fc8c77ccf3da40efc50c6bf43584",
+    "side": "short",
+    "reason": "The EUR/USD price has shown a consistent downward trend throughout the observed period."
+  },
+  {
+    "at": "2026-06-29T17:00:00+09:00",
+    "inputSha256": "01ca5e270312a9b2ee8ea55268212fbcbb09637ab8d53a423031ebb1645244fe",
+    "side": "flat",
+    "reason": "Price closed higher on the current day, indicating a potential reversal from the downtrend that supported the short position."
+  },
+  {
+    "at": "2026-06-30T17:00:00+09:00",
+    "inputSha256": "ccf3e3685d154ea866ba970a295b7298156031e6321922dbea0368b47031d017",
+    "side": "long",
+    "reason": "The price has been rising consistently since June 24th and shows a bullish close today."
+  },
+  {
+    "at": "2026-07-01T17:00:00+09:00",
+    "inputSha256": "b92bfe8fc3185b292a5d3f2528a6cb836e84ed5250ed90452f6919ae7874f4a4",
+    "side": "flat",
+    "reason": "今日の価格が赤のローソク足で閉じており、下落トレンドが続いているため、現在のロングポジションを決済すべきです。"
+  },
+  {
+    "at": "2026-07-02T17:00:00+09:00",
+    "inputSha256": "8462d194d1c193d15068d517987f5adf60f4f882a9f65bcb3a04270d4232a421",
+    "side": "long",
+    "reason": "The current candle is green, indicating a bullish close, and the account is flat."
+  },
+  {
+    "at": "2026-07-03T17:00:00+09:00",
+    "inputSha256": "09bb656fafaeac355360479b18b77f98ebb58f04420b084f9f8e13565d01a6ce",
+    "side": "long",
+    "reason": "The most recent candlestick is green, indicating a bullish close and continued upward price movement."
+  }
+]

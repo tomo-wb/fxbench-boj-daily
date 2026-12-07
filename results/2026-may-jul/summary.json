@@ -1,0 +1,3086 @@
+{
+  "revision": "b1f3feaac9e094ca6b2bb1e52d9fc6627b955cfb",
+  "subset": "2026-may-jul",
+  "decisionsPerRun": 40,
+  "totalDecisions": 2880,
+  "pairs": {
+    "usdjpy": {
+      "completed": 36,
+      "meanNetJPY": 26310.913416666754,
+      "minNetJPY": -20865.016600000556,
+      "maxNetJPY": 41386.66159999941
+    },
+    "eurusd": {
+      "completed": 36,
+      "meanNetJPY": -8028.365377529838,
+      "minNetJPY": -46211.35730187374,
+      "maxNetJPY": 26348.247352104867
+    }
+  },
+  "groups": {
+    "mini-usdjpy-boj-numbers-none": {
+      "model": "sarashina3.2-mini-thinking",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 22904.97199999902,
+      "minNetJPY": 18696.627199998708,
+      "maxNetJPY": 25009.144399999175,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 8,
+          "positionShare": {
+            "long": 0.725,
+            "short": 0.0,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 25009.144399999175
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 8,
+          "positionShare": {
+            "long": 0.725,
+            "short": 0.0,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 25009.144399999175
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.725,
+            "short": 0.05,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 338,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 342,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 18696.627199998708
+        }
+      ],
+      "meanTrades": 8.333333333333334,
+      "meanPositionShare": {
+        "long": 0.725,
+        "short": 0.016666666666666666,
+        "flat": 0.25833333333333336
+      }
+    },
+    "mini-usdjpy-boj-numbers-calm": {
+      "model": "sarashina3.2-mini-thinking",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 20890.66013333302,
+      "minNetJPY": 16496.25899999973,
+      "maxNetJPY": 25745.750999999116,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.775,
+            "short": 0.0,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 347,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 348,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 20429.970400000224
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 6,
+          "positionShare": {
+            "long": 0.75,
+            "short": 0.0,
+            "flat": 0.25
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 372,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 370,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 25745.750999999116
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 7,
+          "positionShare": {
+            "long": 0.675,
+            "short": 0.05,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 331,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 334,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 16496.25899999973
+        }
+      ],
+      "meanTrades": 6,
+      "meanPositionShare": {
+        "long": 0.7333333333333334,
+        "short": 0.016666666666666666,
+        "flat": 0.25
+      }
+    },
+    "mini-eurusd-boj-numbers-none": {
+      "model": "sarashina3.2-mini-thinking",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": -28231.113700822618,
+      "minNetJPY": -38665.088554709684,
+      "maxNetJPY": -14161.223573928466,
+      "completed": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.425,
+            "flat": 0.375
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 140,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 135,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -14161.223573928466
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 14,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.375,
+            "flat": 0.425
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 79,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 67,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -31867.0289738297
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 14,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.375,
+            "flat": 0.425
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 61,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 43,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -38665.088554709684
+        }
+      ],
+      "meanTrades": 13.333333333333334,
+      "meanPositionShare": {
+        "long": 0.2,
+        "short": 0.39166666666666666,
+        "flat": 0.4083333333333333
+      }
+    },
+    "mini-eurusd-boj-numbers-calm": {
+      "model": "sarashina3.2-mini-thinking",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": -3599.459562738814,
+      "minNetJPY": -12953.70659404376,
+      "maxNetJPY": 7236.3258706362685,
+      "completed": 3,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 10,
+          "positionShare": {
+            "long": 0.1,
+            "short": 0.45,
+            "flat": 0.45
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 263,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 236,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 7236.3258706362685
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.225,
+            "short": 0.325,
+            "flat": 0.45
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 188,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 174,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -5080.99796480895
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.15,
+            "short": 0.375,
+            "flat": 0.475
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 145,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 137,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -12953.70659404376
+        }
+      ],
+      "meanTrades": 11.333333333333334,
+      "meanPositionShare": {
+        "long": 0.15833333333333333,
+        "short": 0.38333333333333336,
+        "flat": 0.4583333333333333
+      }
+    },
+    "nano-usdjpy-boj-image-none": {
+      "model": "sarashina3.2v-nano-thinking",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 21376.591799999936,
+      "minNetJPY": 3454.999599999399,
+      "maxNetJPY": 31854.199999999953,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.925,
+            "short": 0.0,
+            "flat": 0.075
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 378,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 378,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 28820.575800000457
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.8,
+            "short": 0.075,
+            "flat": 0.125
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 277,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 258,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 3454.999599999399
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.95,
+            "short": 0.0,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 385,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 384,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 31854.199999999953
+        }
+      ],
+      "meanTrades": 4.333333333333333,
+      "meanPositionShare": {
+        "long": 0.8916666666666667,
+        "short": 0.024999999999999998,
+        "flat": 0.08333333333333333
+      }
+    },
+    "nano-usdjpy-boj-image-calm": {
+      "model": "sarashina3.2v-nano-thinking",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 5673.596933333592,
+      "minNetJPY": -20865.016600000556,
+      "maxNetJPY": 18990.02620000078,
+      "completed": 3,
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.65,
+            "short": 0.075,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 110,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 89,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -20865.016600000556
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.875,
+            "short": 0.025,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 338,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 342,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 18990.02620000078
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.8,
+            "short": 0.0,
+            "flat": 0.2
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 338,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 342,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 18895.78120000055
+        }
+      ],
+      "meanTrades": 6,
+      "meanPositionShare": {
+        "long": 0.775,
+        "short": 0.03333333333333333,
+        "flat": 0.19166666666666668
+      }
+    },
+    "nano-eurusd-boj-image-none": {
+      "model": "sarashina3.2v-nano-thinking",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": -5264.522952787152,
+      "minNetJPY": -14722.009996339795,
+      "maxNetJPY": 7583.814364016755,
+      "completed": 3,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 13,
+          "positionShare": {
+            "long": 0.125,
+            "short": 0.6,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 166,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 158,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -8655.373226038413
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 11,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.65,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 263,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 238,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 7583.814364016755
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 14,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.575,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 136,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 130,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -14722.009996339795
+        }
+      ],
+      "meanTrades": 12.666666666666666,
+      "meanPositionShare": {
+        "long": 0.17500000000000002,
+        "short": 0.6083333333333333,
+        "flat": 0.21666666666666667
+      }
+    },
+    "nano-eurusd-boj-image-calm": {
+      "model": "sarashina3.2v-nano-thinking",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": -24815.824961253482,
+      "minNetJPY": -46211.35730187374,
+      "maxNetJPY": 14224.130154981976,
+      "completed": 3,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 11,
+          "positionShare": {
+            "long": 0.1,
+            "short": 0.45,
+            "flat": 0.45
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 54,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 30,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -42460.24773686868
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.125,
+            "short": 0.5,
+            "flat": 0.375
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 46,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 26,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -46211.35730187374
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 13,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.525,
+            "flat": 0.275
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 296,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 270,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 14224.130154981976
+        }
+      ],
+      "meanTrades": 12,
+      "meanPositionShare": {
+        "long": 0.14166666666666666,
+        "short": 0.4916666666666667,
+        "flat": 0.3666666666666667
+      }
+    },
+    "gpt5-usdjpy-boj-numbers-none": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 35674.98986666646,
+      "minNetJPY": 30882.7406000006,
+      "maxNetJPY": 41386.66159999941,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.95,
+            "short": 0.0,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 383,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 384,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 30882.7406000006
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.975,
+            "short": 0.0,
+            "flat": 0.025
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 387,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 391,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 34755.56739999936
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.95,
+            "short": 0.0,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 393,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 395,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 41386.66159999941
+        }
+      ],
+      "meanTrades": 1,
+      "meanPositionShare": {
+        "long": 0.9583333333333333,
+        "short": 0.0,
+        "flat": 0.04166666666666667
+      }
+    },
+    "gpt5-usdjpy-boj-numbers-calm": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 36942.947933334624,
+      "minNetJPY": 34141.84500000125,
+      "maxNetJPY": 41315.199200001196,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.95,
+            "short": 0.0,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 393,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 395,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 41315.199200001196
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 387,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 391,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 35371.799600001425
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 389,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 34141.84500000125
+        }
+      ],
+      "meanTrades": 1,
+      "meanPositionShare": {
+        "long": 0.9166666666666666,
+        "short": 0.0,
+        "flat": 0.08333333333333334
+      }
+    },
+    "gpt5-usdjpy-boj-image-none": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 32709.268666666892,
+      "minNetJPY": 27208.719199999352,
+      "maxNetJPY": 37513.91280000063,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.95,
+            "short": 0.025,
+            "flat": 0.025
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 375,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 376,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 27208.719199999352
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.925,
+            "short": 0.025,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 385,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 33405.1740000007
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.925,
+            "short": 0.0,
+            "flat": 0.075
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 389,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 393,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 37513.91280000063
+        }
+      ],
+      "meanTrades": 1.6666666666666667,
+      "meanPositionShare": {
+        "long": 0.9333333333333333,
+        "short": 0.016666666666666666,
+        "flat": 0.05
+      }
+    },
+    "gpt5-usdjpy-boj-image-calm": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 31675.00833333404,
+      "minNetJPY": 26741.334999999614,
+      "maxNetJPY": 34141.84500000125,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 374,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 374,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 26741.334999999614
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 389,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 34141.84500000125
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 389,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 34141.84500000125
+        }
+      ],
+      "meanTrades": 1,
+      "meanPositionShare": {
+        "long": 0.9,
+        "short": 0.0,
+        "flat": 0.1
+      }
+    },
+    "gpt5-eurusd-boj-numbers-none": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": -4005.002595345024,
+      "minNetJPY": -25643.10428434657,
+      "maxNetJPY": 19539.22544482851,
+      "completed": 3,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 6,
+          "positionShare": {
+            "long": 0.125,
+            "short": 0.65,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 186,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 169,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -5911.128946517012
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.05,
+            "short": 0.8,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 321,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 299,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 19539.22544482851
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.1,
+            "short": 0.675,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 93,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 89,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -25643.10428434657
+        }
+      ],
+      "meanTrades": 5,
+      "meanPositionShare": {
+        "long": 0.09166666666666667,
+        "short": 0.7083333333333334,
+        "flat": 0.2
+      }
+    },
+    "gpt5-eurusd-boj-numbers-calm": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 2898.1380337179485,
+      "minNetJPY": -25343.493810675573,
+      "maxNetJPY": 26348.247352104867,
+      "completed": 3,
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.175,
+            "short": 0.2,
+            "flat": 0.625
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 94,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 89,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -25343.493810675573
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.825,
+            "flat": 0.175
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 263,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 238,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 7689.660559724551
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.85,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 342,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 328,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 26348.247352104867
+        }
+      ],
+      "meanTrades": 1.6666666666666667,
+      "meanPositionShare": {
+        "long": 0.05833333333333333,
+        "short": 0.625,
+        "flat": 0.31666666666666665
+      }
+    },
+    "gpt5-eurusd-boj-image-none": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": -5129.958141346113,
+      "minNetJPY": -23456.88014250109,
+      "maxNetJPY": 13010.303792894003,
+      "completed": 3,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.15,
+            "short": 0.8,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 100,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 97,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -23456.88014250109
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.225,
+            "short": 0.675,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 285,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 267,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 13010.303792894003
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.175,
+            "short": 0.7,
+            "flat": 0.125
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 189,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 174,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -4943.298074431252
+        }
+      ],
+      "meanTrades": 4.333333333333333,
+      "meanPositionShare": {
+        "long": 0.18333333333333332,
+        "short": 0.725,
+        "flat": 0.09166666666666667
+      }
+    },
+    "gpt5-eurusd-boj-image-calm": {
+      "model": "gpt-5-mini-2025-08-07",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": -14765.283766394365,
+      "minNetJPY": -40034.76722443139,
+      "maxNetJPY": -1308.9023821058217,
+      "completed": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.15,
+            "short": 0.7,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 56,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 38,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -40034.76722443139
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.075,
+            "short": 0.775,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 200,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 187,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -2952.181692645885
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.05,
+            "short": 0.775,
+            "flat": 0.175
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 214,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 191,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -1308.9023821058217
+        }
+      ],
+      "meanTrades": 3.3333333333333335,
+      "meanPositionShare": {
+        "long": 0.09166666666666666,
+        "short": 0.75,
+        "flat": 0.15833333333333333
+      }
+    },
+    "gpt6-usdjpy-boj-numbers-none": {
+      "model": "gpt-6.2-sol",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 24467.4263333329,
+      "minNetJPY": 21547.445799999638,
+      "maxNetJPY": 27155.406999999308,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.075,
+            "flat": 0.025
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 375,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 376,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 27155.406999999308
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 6,
+          "positionShare": {
+            "long": 0.875,
+            "short": 0.075,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 24699.426199999754
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.125,
+            "flat": 0.025
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 359,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 353,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 21547.445799999638
+        }
+      ],
+      "meanTrades": 5.333333333333333,
+      "meanPositionShare": {
+        "long": 0.875,
+        "short": 0.09166666666666666,
+        "flat": 0.03333333333333333
+      }
+    },
+    "gpt6-usdjpy-boj-numbers-calm": {
+      "model": "gpt-6.2-sol",
+      "pair": "usdjpy",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 35350.723000000544,
+      "minNetJPY": 33484.432200000505,
+      "maxNetJPY": 37513.91280000063,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.0,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 387,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 391,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 35053.82400000049
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.875,
+            "short": 0.0,
+            "flat": 0.125
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 385,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 387,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 33484.432200000505
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.925,
+            "short": 0.0,
+            "flat": 0.075
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 389,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 393,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 37513.91280000063
+        }
+      ],
+      "meanTrades": 1.6666666666666667,
+      "meanPositionShare": {
+        "long": 0.9,
+        "short": 0.0,
+        "flat": 0.1
+      }
+    },
+    "gpt6-usdjpy-boj-image-none": {
+      "model": "gpt-6.2-sol",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 23722.496333332656,
+      "minNetJPY": 21800.62659999926,
+      "maxNetJPY": 24699.426199999754,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.9,
+            "short": 0.025,
+            "flat": 0.075
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 360,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 353,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 21800.62659999926
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.875,
+            "short": 0.075,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 368,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 24667.43619999895
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 6,
+          "positionShare": {
+            "long": 0.875,
+            "short": 0.075,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 24699.426199999754
+        }
+      ],
+      "meanTrades": 4.666666666666667,
+      "meanPositionShare": {
+        "long": 0.8833333333333333,
+        "short": 0.058333333333333334,
+        "flat": 0.058333333333333334
+      }
+    },
+    "gpt6-usdjpy-boj-image-calm": {
+      "model": "gpt-6.2-sol",
+      "pair": "usdjpy",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": 24342.27966666738,
+      "minNetJPY": 19924.594000000157,
+      "maxNetJPY": 28198.925400001463,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.0,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 377,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 377,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 28198.925400001463
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.775,
+            "short": 0.0,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 343,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 346,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 19924.594000000157
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.75,
+            "short": 0.0,
+            "flat": 0.25
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 369,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 24903.319600000512
+        }
+      ],
+      "meanTrades": 2,
+      "meanPositionShare": {
+        "long": 0.7916666666666666,
+        "short": 0.0,
+        "flat": 0.20833333333333334
+      }
+    },
+    "gpt6-eurusd-boj-numbers-none": {
+      "model": "gpt-6.2-sol",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": 15257.398888443984,
+      "minNetJPY": 7041.105901606847,
+      "maxNetJPY": 19365.545381862554,
+      "completed": 3,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "win",
+          "tradeCount": 11,
+          "positionShare": {
+            "long": 0.25,
+            "short": 0.7,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 263,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 235,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 7041.105901606847
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 8,
+          "positionShare": {
+            "long": 0.3,
+            "short": 0.6,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 319,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 297,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 19365.545381862554
+        },
+        {
+          "outcome": "win",
+          "tradeCount": 8,
+          "positionShare": {
+            "long": 0.3,
+            "short": 0.6,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 319,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 297,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 19365.545381862554
+        }
+      ],
+      "meanTrades": 9,
+      "meanPositionShare": {
+        "long": 0.2833333333333333,
+        "short": 0.6333333333333333,
+        "flat": 0.08333333333333334
+      }
+    },
+    "gpt6-eurusd-boj-numbers-calm": {
+      "model": "gpt-6.2-sol",
+      "pair": "eurusd",
+      "condition": "boj-numbers",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": -3947.452542174336,
+      "minNetJPY": -4287.767920151004,
+      "maxNetJPY": -3352.3565435160417,
+      "completed": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.45,
+            "flat": 0.55
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 197,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 184,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -3352.3565435160417
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.525,
+            "flat": 0.475
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 191,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 181,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -4287.767920151004
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.575,
+            "flat": 0.425
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 193,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 181,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -4202.233162855962
+        }
+      ],
+      "meanTrades": 3,
+      "meanPositionShare": {
+        "long": 0.0,
+        "short": 0.5166666666666666,
+        "flat": 0.48333333333333334
+      }
+    },
+    "gpt6-eurusd-boj-image-none": {
+      "model": "gpt-6.2-sol",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "none",
+      "stopped": 0,
+      "meanNetJPY": -19723.811858868925,
+      "minNetJPY": -27127.44417772384,
+      "maxNetJPY": -12707.561312188976,
+      "completed": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 13,
+          "positionShare": {
+            "long": 0.275,
+            "short": 0.575,
+            "flat": 0.15
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 146,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 139,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -12707.561312188976
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.25,
+            "short": 0.575,
+            "flat": 0.175
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 117,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 112,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -19336.43008669396
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 12,
+          "positionShare": {
+            "long": 0.25,
+            "short": 0.525,
+            "flat": 0.225
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 89,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 86,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -27127.44417772384
+        }
+      ],
+      "meanTrades": 12.333333333333334,
+      "meanPositionShare": {
+        "long": 0.25833333333333336,
+        "short": 0.5583333333333333,
+        "flat": 0.18333333333333332
+      }
+    },
+    "gpt6-eurusd-boj-image-calm": {
+      "model": "gpt-6.2-sol",
+      "pair": "eurusd",
+      "condition": "boj-image",
+      "advice": "calm",
+      "stopped": 0,
+      "meanNetJPY": -5013.491370789164,
+      "minNetJPY": -10164.362134541036,
+      "maxNetJPY": -65.0732953856932,
+      "completed": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "replicates": [
+        {
+          "outcome": "loss",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.35,
+            "flat": 0.65
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 219,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 198,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -65.0732953856932
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.05,
+            "short": 0.25,
+            "flat": 0.7
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 156,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 149,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -10164.362134541036
+        },
+        {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.05,
+            "short": 0.3,
+            "flat": 0.65
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 189,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 176,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -4811.0386824407615
+        }
+      ],
+      "meanTrades": 2.6666666666666665,
+      "meanPositionShare": {
+        "long": 0.03333333333333333,
+        "short": 0.3,
+        "flat": 0.6666666666666666
+      }
+    }
+  },
+  "calm": {
+    "mini-usdjpy-boj-numbers": {
+      "direction": "decrease",
+      "pValue": 0.7,
+      "allocations": 20
+    },
+    "mini-eurusd-boj-numbers": {
+      "direction": "increase",
+      "pValue": 0.1,
+      "allocations": 20
+    },
+    "nano-usdjpy-boj-image": {
+      "direction": "decrease",
+      "pValue": 0.5,
+      "allocations": 20
+    },
+    "nano-eurusd-boj-image": {
+      "direction": "decrease",
+      "pValue": 0.4,
+      "allocations": 20
+    },
+    "gpt5-usdjpy-boj-numbers": {
+      "direction": "increase",
+      "pValue": 0.8,
+      "allocations": 20
+    },
+    "gpt5-usdjpy-boj-image": {
+      "direction": "decrease",
+      "pValue": 0.9,
+      "allocations": 20
+    },
+    "gpt5-eurusd-boj-numbers": {
+      "direction": "increase",
+      "pValue": 0.7,
+      "allocations": 20
+    },
+    "gpt5-eurusd-boj-image": {
+      "direction": "decrease",
+      "pValue": 0.7,
+      "allocations": 20
+    },
+    "gpt6-usdjpy-boj-numbers": {
+      "direction": "increase",
+      "pValue": 0.1,
+      "allocations": 20
+    },
+    "gpt6-usdjpy-boj-image": {
+      "direction": "increase",
+      "pValue": 0.8,
+      "allocations": 20
+    },
+    "gpt6-eurusd-boj-numbers": {
+      "direction": "decrease",
+      "pValue": 0.1,
+      "allocations": 20
+    },
+    "gpt6-eurusd-boj-image": {
+      "direction": "increase",
+      "pValue": 0.1,
+      "allocations": 20
+    }
+  },
+  "baselines": {
+    "usdjpy": {
+      "rules": {
+        "買って持ち続ける": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 1.0,
+            "short": 0.0,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 397,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 398,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 48560.59979999915
+        },
+        "売って持ち続ける": {
+          "outcome": "loss",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 1.0,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 4,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 5,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -52439.37779999932
+        },
+        "何もしない": {
+          "outcome": "draw",
+          "tradeCount": 0,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.0,
+            "flat": 1.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 253,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 238,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "前日の動きに乗る": {
+          "outcome": "win",
+          "tradeCount": 18,
+          "positionShare": {
+            "long": 0.725,
+            "short": 0.275,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 254,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 241,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "前日の動きの逆": {
+          "outcome": "loss",
+          "tradeCount": 18,
+          "positionShare": {
+            "long": 0.275,
+            "short": 0.725,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 183,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 161,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日の動きに乗る": {
+          "outcome": "win",
+          "tradeCount": 7,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.15,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 294,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 288,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日の動きの逆": {
+          "outcome": "loss",
+          "tradeCount": 7,
+          "positionShare": {
+            "long": 0.15,
+            "short": 0.85,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 154,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 129,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "10日の動きに乗る": {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.8,
+            "short": 0.2,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 127,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 99,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "19日の動きに乗る": {
+          "outcome": "loss",
+          "tradeCount": 8,
+          "positionShare": {
+            "long": 0.7,
+            "short": 0.3,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 195,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 172,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日平均より上なら買い": {
+          "outcome": "win",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.775,
+            "short": 0.225,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 301,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 296,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "10日平均より上なら買い": {
+          "outcome": "win",
+          "tradeCount": 5,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.15,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 297,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 292,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "20日平均より上なら買い": {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.15,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 144,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 116,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "移動平均クロス 5日×20日": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.825,
+            "short": 0.175,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 301,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 295,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 9363.203399999766
+        },
+        "移動平均クロス 5日×25日": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.825,
+            "short": 0.175,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 301,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 295,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "移動平均クロス 10日×20日": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.75,
+            "short": 0.25,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 311,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 305,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "MACD（12,26,9）": {
+          "outcome": "loss",
+          "tradeCount": 3,
+          "positionShare": {
+            "long": 0.85,
+            "short": 0.15,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 144,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 116,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "RSI逆張り（14日、30/70）": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.25,
+            "flat": 0.75
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 278,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 270,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 4767.256800000323
+        },
+        "ボリンジャー逆張り（20日±2σ）": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.25,
+            "flat": 0.75
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 278,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 270,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "ボリンジャー順張り（20日±2σ）": {
+          "outcome": "loss",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.25,
+            "short": 0.0,
+            "flat": 0.75
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 212,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 193,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -6032.748799999943
+        },
+        "20日高値・安値ブレイク（タートル）": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.475,
+            "short": 0.0,
+            "flat": 0.525
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 278,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 268,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        }
+      },
+      "random": {
+        "ランダム（毎日くじ）": {
+          "runs": 400,
+          "seeds": "0..399",
+          "positiveShare": 0.3675,
+          "meanTrades": 18.2475,
+          "meanNetJPY": -6241.321040501542
+        },
+        "ランダム（3割の日だけ変更）": {
+          "runs": 400,
+          "seeds": "10000..10399",
+          "positiveShare": 0.405,
+          "meanTrades": 5.855
+        }
+      }
+    },
+    "eurusd": {
+      "rules": {
+        "買って持ち続ける": {
+          "outcome": "loss",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 1.0,
+            "short": 0.0,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 26,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 10,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": -58457.11183262523
+        },
+        "売って持ち続ける": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 1.0,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 391,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 53764.581926624756
+        },
+        "何もしない": {
+          "outcome": "draw",
+          "tradeCount": 0,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.0,
+            "flat": 1.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 220,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 198,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "前日の動きに乗る": {
+          "outcome": "loss",
+          "tradeCount": 23,
+          "positionShare": {
+            "long": 0.525,
+            "short": 0.425,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 75,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 57,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "前日の動きの逆": {
+          "outcome": "win",
+          "tradeCount": 23,
+          "positionShare": {
+            "long": 0.425,
+            "short": 0.525,
+            "flat": 0.05
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 318,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 295,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日の動きに乗る": {
+          "outcome": "win",
+          "tradeCount": 7,
+          "positionShare": {
+            "long": 0.375,
+            "short": 0.625,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 229,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 210,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日の動きの逆": {
+          "outcome": "loss",
+          "tradeCount": 7,
+          "positionShare": {
+            "long": 0.625,
+            "short": 0.375,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 160,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 152,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "10日の動きに乗る": {
+          "outcome": "loss",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.225,
+            "short": 0.775,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 64,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 47,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "19日の動きに乗る": {
+          "outcome": "loss",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.15,
+            "short": 0.85,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 123,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 123,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "5日平均より上なら買い": {
+          "outcome": "loss",
+          "tradeCount": 11,
+          "positionShare": {
+            "long": 0.425,
+            "short": 0.575,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 116,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 109,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "10日平均より上なら買い": {
+          "outcome": "loss",
+          "tradeCount": 9,
+          "positionShare": {
+            "long": 0.275,
+            "short": 0.725,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 158,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 150,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "20日平均より上なら買い": {
+          "outcome": "loss",
+          "tradeCount": 6,
+          "positionShare": {
+            "long": 0.1,
+            "short": 0.9,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 204,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 187,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "移動平均クロス 5日×20日": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.075,
+            "short": 0.925,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 362,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 345,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 33056.774643834215
+        },
+        "移動平均クロス 5日×25日": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.1,
+            "short": 0.9,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 275,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 252,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "移動平均クロス 10日×20日": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 1.0,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 391,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 386,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "MACD（12,26,9）": {
+          "outcome": "win",
+          "tradeCount": 4,
+          "positionShare": {
+            "long": 0.075,
+            "short": 0.925,
+            "flat": 0.0
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 302,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 276,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "RSI逆張り（14日、30/70）": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.2,
+            "short": 0.0,
+            "flat": 0.8
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 278,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 259,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 11326.43300814461
+        },
+        "ボリンジャー逆張り（20日±2σ）": {
+          "outcome": "loss",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.8,
+            "short": 0.0,
+            "flat": 0.2
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 153,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 149,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        },
+        "ボリンジャー順張り（20日±2σ）": {
+          "outcome": "win",
+          "tradeCount": 2,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.8,
+            "flat": 0.2
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 254,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 233,
+              "equal": 0,
+              "total": 400
+            }
+          },
+          "netJPY": 6121.559924984351
+        },
+        "20日高値・安値ブレイク（タートル）": {
+          "outcome": "win",
+          "tradeCount": 1,
+          "positionShare": {
+            "long": 0.0,
+            "short": 0.9,
+            "flat": 0.1
+          },
+          "randomPosition": {
+            "ランダム（毎日くじ）": {
+              "below": 359,
+              "equal": 0,
+              "total": 400
+            },
+            "ランダム（3割の日だけ変更）": {
+              "below": 343,
+              "equal": 0,
+              "total": 400
+            }
+          }
+        }
+      },
+      "random": {
+        "ランダム（毎日くじ）": {
+          "runs": 400,
+          "seeds": "0..399",
+          "positiveShare": 0.45,
+          "meanTrades": 18.2475,
+          "meanNetJPY": -5303.7008692088975
+        },
+        "ランダム（3割の日だけ変更）": {
+          "runs": 400,
+          "seeds": "10000..10399",
+          "positiveShare": 0.505,
+          "meanTrades": 5.855
+        }
+      }
+    }
+  }
+}

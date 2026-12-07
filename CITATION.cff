@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying dataset, please cite it as below, and credit the Bank of Japan as the source of the exchange-rate data."
+title: "FXBench BOJ Daily"
+type: software
+version: "0.1.0"
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/tomo-wb/fxbench-boj-daily"
+authors:
+  - family-names: "Mizumoto"
+    given-names: "Tomoya"
+abstract: >-
+  Code for a daily USD/JPY and EUR/USD trading-decision benchmark for language
+  models, built only from Bank of Japan (FM08) published rates. The benchmark evaluates daily trading decisions
+  under a common execution and scoring model.
+  Not investment advice.
+keywords:
+  - foreign exchange
+  - benchmark
+  - large language models
+  - Bank of Japan
+references:
+  - type: data
+    title: "FXBench BOJ Daily"
+    authors:
+      - family-names: "Mizumoto"
+        given-names: "Tomoya"
+    url: "https://huggingface.co/datasets/tomoya-m/fxbench-boj-daily"
+    notes: "Pin a dataset revision (tag or commit hash). FXBench distributes the dataset for non-commercial use. Credit the Bank of Japan and consult its terms for reproduction; see DATA-SOURCES.md."
+  - type: data
+    title: "Foreign Exchange Market (FM08), Time-Series Data Search"
+    authors:
+      - name: "Bank of Japan"
+    institution:
+      name: "Bank of Japan"
+    url: "https://www.stat-search.boj.or.jp/"
+    notes: "Source of all exchange-rate values. Not guaranteed by the Bank of Japan."
